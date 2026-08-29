@@ -12,7 +12,7 @@
 
 <!--- 🔭 I’m currently working on a **MultiTenant School Management System**-->
 
-- 🌱 I’m currently learning **DSA**
+- 🌱 I’m currently learning **LLM Engineering**
 
 - 💬 Ask me about **Spring Boot, Node.js, TypeScript and Next.js**
 
