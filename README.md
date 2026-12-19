@@ -34,9 +34,4 @@ I'm a software engineer who is obsessed with how things work, all the way down. 
 
 ---
 
-### GitHub activity
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=amanzecodes&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=amanzecodes&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</div>
