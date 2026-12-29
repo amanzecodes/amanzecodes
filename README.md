@@ -17,7 +17,7 @@ I'm a software engineer who is obsessed with how things work, all the way down. 
 
 - 💼 Built systems at **Landmark Africa** that have processed **over $100k**
 - 🎓 Studying **Computer Science** at **Covenant University**
-- 🌱 Currently learning **memory management in C**
+- 🌱 Currently learning **LLM Engineering**
 - 💬 Ask me about **Spring Boot, Node.js, TypeScript and Next.js**
 
 ---
